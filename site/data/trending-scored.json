@@ -1,8 +1,27 @@
 {
-  "scoredAt": "2026-12-03T22:28:12.881Z",
+  "scoredAt": "2026-12-04T11:50:40.136Z",
   "ttlHours": 24,
   "currentAlgoVersion": 11,
-  "totalScored": 0,
-  "cacheSize": 0,
-  "scores": {}
+  "totalScored": 1,
+  "cacheSize": 200,
+  "scores": {
+    "p-e-w/heretic": {
+      "repo": "p-e-w/heretic",
+      "totalStars": 45382,
+      "analyzedStars": 5000,
+      "fakePercent": 20.5,
+      "riskLevel": "high",
+      "suspiciousStars": 1025,
+      "realStars": 36079,
+      "insufficientData": false,
+      "bursts": 0,
+      "validatedBursts": 0,
+      "sampleSize": 200,
+      "suspiciousSampleRatio": 0.205,
+      "burstVerdicts": [],
+      "warning": null,
+      "scoredAt": 1796384576862,
+      "algoVersion": 11
+    }
+  }
 }
