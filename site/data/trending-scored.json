@@ -1,9 +1,9 @@
 {
-  "scoredAt": "2026-12-22T04:18:28.044Z",
+  "scoredAt": "2026-12-22T18:25:55.404Z",
   "ttlHours": 24,
   "currentAlgoVersion": 11,
-  "totalScored": 2,
-  "cacheSize": 1006,
+  "totalScored": 1,
+  "cacheSize": 831,
   "scores": {
     "p-e-w/heretic": {
       "repo": "p-e-w/heretic",
@@ -21,24 +21,6 @@
       "burstVerdicts": [],
       "warning": null,
       "scoredAt": 1797885197432,
-      "algoVersion": 11
-    },
-    "hiveforensics-ai/knolo-core": {
-      "repo": "HiveForensics-AI/knolo-core",
-      "totalStars": 661,
-      "analyzedStars": 0,
-      "fakePercent": 0,
-      "riskLevel": "low",
-      "suspiciousStars": 0,
-      "realStars": 661,
-      "insufficientData": true,
-      "bursts": [],
-      "validatedBursts": [],
-      "sampleSize": 0,
-      "suspiciousSampleRatio": null,
-      "burstVerdicts": [],
-      "warning": "Below 1000-star verdict threshold",
-      "scoredAt": 1797783421159,
       "algoVersion": 11
     }
   }
